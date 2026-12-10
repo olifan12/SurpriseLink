@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SurpriseLink — Make someone's day</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><span class="brand-mark">✦</span> SurpriseLink</a>
+  <nav><a href="#how">How it works</a><a href="#create">Create surprise</a></nav>
+  <a class="nav-cta" href="#create">Make a surprise <span>↗</span></a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow"><i></i> A little magic, delivered privately</span>
+      <h1>Make their day<br><em>unforgettable.</em></h1>
+      <p>Turn your words, photos, videos and voice into a beautiful surprise. Send one private link. Let the moment unfold.</p>
+      <div class="hero-actions"><a class="primary" href="#create">Create a surprise <span>→</span></a><a class="text-link" href="#how">See how it works ↓</a></div>
+      <div class="trust"><span>✦</span> Free private surprise links · No payment needed</div>
+    </div>
+    <div class="hero-art">
+      <div class="glow"></div>
+      <div class="floating-note note-one">♡ A message for you</div>
+      <div class="gift-card">
+        <div class="gift-top">A LITTLE SOMETHING</div>
+        <div class="gift-bow">✧</div>
+        <div class="gift-box"><span>✦</span></div>
+        <div class="gift-bottom">OPEN WHEN YOU'RE READY</div>
+      </div>
+      <div class="floating-note note-two">Made with love ✨</div>
+    </div>
+  </section>
+
+  <section class="feature-strip">
+    <div><b>01</b><span>Write your message</span></div><div><b>02</b><span>Add your memories</span></div>
+    <div><b>03</b><span>Create your free link</span></div><div><b>04</b><span>Share the reveal link</span></div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="section-heading"><span class="eyebrow">THE EXPERIENCE</span><h2>More than a message.<br><em>A moment to remember.</em></h2></div>
+    <div class="feature-grid">
+      <article class="feature"><div class="feature-icon">Aa</div><h3>Your words</h3><p>Write a heartfelt note, a birthday wish or a secret little message.</p></article>
+      <article class="feature"><div class="feature-icon">▧</div><h3>Your memories</h3><p>Add photos and videos that make your story personal.</p></article>
+      <article class="feature"><div class="feature-icon">♫</div><h3>Your voice</h3><p>Include an audio recording so they can hear it from you.</p></article>
+      <article class="feature"><div class="feature-icon">✧</div><h3>The big reveal</h3><p>They open a private link to discover your surprise.</p></article>
+    </div>
+  </section>
+
+  <section class="create-section" id="create">
+    <div class="create-intro">
+      <span class="eyebrow">START SOMETHING SPECIAL</span>
+      <h2>Create your<br><em>surprise link.</em></h2>
+      <p>Fill in the details below. Creating and activating your surprise link is free for now.</p>
+      <div class="privacy-note"><span>🎁</span><div><b>Free for now</b><small>No payment is required. Your private reveal link is created immediately.</small></div></div>
+    </div>
+    <form id="surpriseForm" class="form-card">
+      <div class="form-title"><span>✦</span><div><h3>Your surprise</h3><p>Every detail makes it more meaningful.</p></div></div>
+      <div class="two-col">
+        <label>Your name<input name="senderName" placeholder="e.g. Alex"></label>
+        <label>Recipient's name<input name="recipientName" required placeholder="Who is it for?"></label>
+      </div>
+      <label>Recipient's phone or contact<input name="recipientContact" required placeholder="+251 ... / Telegram username"></label>
+      <label>Your message<textarea name="message" required rows="4" placeholder="Write something they'll love reading..."></textarea></label>
+      <label>Add photos, videos or audio <span class="optional">UP TO 8 FILES · 40 MB EACH</span>
+        <div class="upload-box"><input id="media" type="file" name="media" accept="image/*,video/*,audio/*" multiple><div class="upload-symbol">＋</div><b>Choose your memories</b><small>Images, videos and audio recordings</small><div id="fileNames" class="file-names"></div></div>
+      </label>
+      <label>When should they open it? <span class="optional">OPTIONAL</span><input type="datetime-local" name="revealDate"></label>
+      <button class="primary submit-btn" type="submit">Create my surprise <span>→</span></button>
+      <p class="form-foot">Free mode: no payment required. After creation, copy and share your private link.</p>
+      <div id="result" class="result" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section class="delivery">
+    <span class="eyebrow">ONE LINK, YOUR WAY</span><h2>Send it where they are.</h2>
+    <p>After creating your surprise for free, copy its private link and share it.</p>
+    <div class="channels"><span>◉ WhatsApp</span><span>➤ Telegram</span><span>f Facebook</span><span>✉ SMS</span></div>
+  </section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">✦</span> SurpriseLink</a><span>Make moments matter.</span><small>© 2026 SurpriseLink</small></footer>
+<script src="/app.js"></script>
+</body></html>
